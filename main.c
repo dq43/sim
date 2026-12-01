@@ -16,7 +16,7 @@ typedef struct {
 int main(void) {
     Body p;
     p.position.x = 0.0;
-    p.position.y = 0.0;
+    p.position.y = 40.0;
     p.position.z = 1005.0;
     p.velocity.x = 0.0;
     p.velocity.y = 0.0;
